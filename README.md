@@ -34,12 +34,12 @@ Webエンジニアとして働きながら、趣味でゲーム、ライブラ�
 ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=38bdf8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=38bdf8)
 ![Ruby](https://img.shields.io/badge/Ruby-0f172a?style=flat-square&logo=ruby&logoColor=38bdf8)
-![C++](https://img.shields.io/badge/C++-0f172a?style=flat-square&logo=cplusplus&logoColor=38bdf8)
-![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=38bdf8)
-![CSS](https://img.shields.io/badge/CSS-0f172a?style=flat-square&logo=css&logoColor=38bdf8)
 
 ### Personal Projects
 
+![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=38bdf8)
+![CSS](https://img.shields.io/badge/CSS-0f172a?style=flat-square&logo=css&logoColor=38bdf8)
+![C++](https://img.shields.io/badge/C++-0f172a?style=flat-square&logo=cplusplus&logoColor=38bdf8)
 ![Rust](https://img.shields.io/badge/Rust-0f172a?style=flat-square&logo=rust&logoColor=38bdf8)
 ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=38bdf8)
 ![Dart](https://img.shields.io/badge/Dart-0f172a?style=flat-square&logo=dart&logoColor=38bdf8)
