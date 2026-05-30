@@ -1,0 +1,43 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">owoDra profile header</title>
+  <desc id="desc">A minimal futuristic cyan and blue profile header for owoDra.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fafc"/>
+      <stop offset="0.55" stop-color="#eef7ff"/>
+      <stop offset="1" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="line" x1="160" y1="159" x2="1040" y2="159" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#22d3ee"/>
+      <stop offset="0.52" stop-color="#38bdf8"/>
+      <stop offset="0.82" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="100" y="92" width="1000" height="136" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.086 0 0 0 0 0.827 0 0 0 0 0.933 0 0 0 0.32 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <path d="M160 160H1040" stroke="url(#line)" stroke-width="2"/>
+  <path d="M212 126H330M870 194H988M445 118H520M680 202H755" stroke="#38bdf8" stroke-opacity="0.56" stroke-width="1"/>
+  <path d="M279 160L316 123H410L447 160L410 197H316L279 160Z" stroke="#0891b2" stroke-opacity="0.28"/>
+  <path d="M753 160L790 123H884L921 160L884 197H790L753 160Z" stroke="#2563eb" stroke-opacity="0.22"/>
+
+  <g filter="url(#glow)">
+    <text x="600" y="153" text-anchor="middle" fill="#0f172a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="64" font-weight="750" letter-spacing="0">owoDra</text>
+    <text x="600" y="195" text-anchor="middle" fill="#0369a1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="500" letter-spacing="3">WEB ENGINEER / TOOLMAKER / AI HARNESS BUILDER</text>
+  </g>
+
+  <circle cx="170" cy="160" r="4" fill="#06b6d4"/>
+  <circle cx="1030" cy="160" r="4" fill="#2563eb"/>
+  <circle cx="600" cy="160" r="5" fill="#38bdf8"/>
+</svg>
